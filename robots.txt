@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# 允許主流 AI 搜尋與訓練爬蟲讀取公開內容
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.lucid-am.com/sitemap.xml
